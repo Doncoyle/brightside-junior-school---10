@@ -1,16 +1,46 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Brightside School Website
 
-Currently, two official plugins are available:
+A responsive school website built with HTML, CSS, and JavaScript.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+Brightside School is a web development project designed to provide visitors with school information through a clean, accessible, and mobile-friendly interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Responsive website layout
+- School homepage and information sections
+- Interactive elements using JavaScript
+- Chatbot interface
+- WhatsApp contact button
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
+
+## Getting Started
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser, or use a local development server.
+
+## Live Demo
+
+Add your published website URL here.
+
+## Future Improvements
+
+- Complete and test the admissions enquiry form.
+- Improve tablet and mobile layouts.
+- Verify WhatsApp redirects on the live website.
+- Add secure enquiry submission and backend integration where needed.
+
+## Developer
+
+Donald Bett
+
+- GitHub: https://github.com/Doncoyle
